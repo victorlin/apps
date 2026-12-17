@@ -19,3 +19,6 @@
 [submodule "cat-calorie-calculator"]
 	path = cat-calorie-calculator
 	url = https://github.com/victorlin/cat-calorie-calculator
+[submodule "subtitle-helpers"]
+	path = subtitle-helpers
+	url = https://github.com/victorlin/subtitle-helpers
